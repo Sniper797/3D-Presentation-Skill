@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 Mohammad Ghassan (https://github.com/Sniper797)
+Required Notice: Copyright (c) 2026 Ahmed Saif and Mohammad Ghassan (https://github.com/Sniper797)
 
 # Additional Permission for Built Presentations
 

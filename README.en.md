@@ -96,7 +96,7 @@ This skill grew out of a collaboration between **Ahmed Saif** and Mohammad Ghass
 
 ## License
 
-Copyright (c) 2026 Mohammad Ghassan. Released under the [PolyForm Strict License 1.0.0](LICENSE.md):
+Copyright (c) 2026 Ahmed Saif and Mohammad Ghassan. Released under the [PolyForm Strict License 1.0.0](LICENSE.md):
 
 - **Allowed:** downloading and using it for learning, experiments and personal projects, and at universities and non-profit organizations.
 - **The deck you build is yours:** your scene, slides and text belong to you, and you may send, publish and present the built file to anyone, with the engine embedded in it. Whoever receives it may open it and show it. This is an additional permission, written at the top of [LICENSE.md](LICENSE.md).
