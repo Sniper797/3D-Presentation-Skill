@@ -92,7 +92,7 @@ Not yet tried:
 
 ## Where it came from
 
-This skill grew out of a collaboration between **Ahmed Saif** and Mohammad Ghassan. Ahmed made the original presentation for his team's steam power plant project; Mohammad took it and improved it with Ahmed's own prompt. The format, the look and the first version of the engine come from that presentation: one world, with the camera flying between its parts. This skill then turned that way of presenting into a general method for any project, and added the measuring. The plant scene itself is the team's work, so it is not in this repository.
+This skill grew out of a collaboration between **[Ahmed Saif](https://github.com/AhmedSaifElyass)** and Mohammad Ghassan. Ahmed made the original presentation for his team's steam power plant project; Mohammad took it and improved it with Ahmed's own prompt. The format, the look and the first version of the engine come from that presentation: one world, with the camera flying between its parts. This skill then turned that way of presenting into a general method for any project, and added the measuring. The plant scene itself is the team's work, so it is not in this repository.
 
 ## License
 
